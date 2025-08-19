@@ -160,8 +160,8 @@ class CountingOperation : public Operation<T, T> {
         out << "c " << format << "\n";
         out << "c s log10-estimate "
 	    << my_log10(result)
-	  //            << boost::multiprecision::log10(
-	  //                   boost::multiprecision::cpp_dec_float_100(result))
+	  //         << boost::multiprecision::log10(
+	  //              boost::multiprecision::cpp_dec_float_100(result))
             << "\n";
         if (vm["float"].as<bool>())
           out << "c s exact float " << result << "\n";
